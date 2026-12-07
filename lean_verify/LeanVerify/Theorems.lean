@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms luscinia_nightingale_tts_reentrancy_blocked
+#print axioms luscinia_nightingale_tts_underpaid_rejected
+#print axioms luscinia_nightingale_tts_zero_owner_rejected
+#print axioms luscinia_nightingale_tts_mint_preserves_cap
+#print axioms luscinia_nightingale_tts_mint_conserves_supply_diff
+end LeanVerify
